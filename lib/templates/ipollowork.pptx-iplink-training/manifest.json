@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "ipollowork.pptx-iplink-training",
+  "version": "1.0.0",
+  "kind": "design",
+  "category": "slides",
+  "subcategory": "product-intro",
+  "style": "technical",
+  "tags": [
+    "pptx-compatible",
+    "iplink",
+    "corporate",
+    "product-intro"
+  ],
+  "pptxCompatibility": "native-editable",
+  "surface": "design",
+  "title": "普联企业产品推介",
+  "description": "基于《普联模型训练平台介绍》提炼的企业产品推介模板：封面 / 目录章节隔页（蓝色高亮框）/ 图文内容页 / 结尾页，品牌蓝 #0064B0。",
+  "cover": "cover.png",
+  "entry": "entry.html",
+  "source": {
+    "name": "iPLink 普联软件",
+    "license": "Proprietary"
+  },
+  "designSystem": {
+    "tokenVersion": 1,
+    "editableGroups": [
+      "theme",
+      "background",
+      "typography",
+      "components"
+    ],
+    "tokens": "design-tokens.css",
+    "variables": [
+      {
+        "id": "--ipw-color-primary",
+        "label": "品牌主色",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-accent",
+        "label": "品牌深蓝",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-secondary",
+        "label": "浅蓝底",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-on-primary",
+        "label": "主色上文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-bg",
+        "label": "页面背景",
+        "type": "color",
+        "group": "background"
+      },
+      {
+        "id": "--ipw-color-surface",
+        "label": "卡片表面",
+        "type": "color",
+        "group": "background"
+      },
+      {
+        "id": "--ipw-color-text",
+        "label": "正文文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-muted",
+        "label": "次要文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-border",
+        "label": "边框",
+        "type": "color",
+        "group": "components"
+      },
+      {
+        "id": "--ipw-font-display",
+        "label": "标题字体",
+        "type": "font",
+        "group": "typography"
+      },
+      {
+        "id": "--ipw-font-body",
+        "label": "正文字体",
+        "type": "font",
+        "group": "typography"
+      },
+      {
+        "id": "--ipw-card-radius",
+        "label": "圆角",
+        "type": "number",
+        "group": "components"
+      }
+    ]
+  },
+  "applyChecklist": [
+    "将所有示例文案与数据替换为经过核实的真实内容（遵循 PPT制作流程.md 阶段1：每个关键数字须有出处）。",
+    "保持版式骨架：封面 → 目录（蓝色高亮框标记当前章节，slide 2/5/10 同版式）→ 图文内容页 → 结尾页。",
+    "通过 design-tokens.css 调整品牌色与字体；不要破坏 ipw-theme 标记与 --ipw-* 变量命名。",
+    "新页从相近版式页复制再改内容；目录条目文字保持左对齐（align-items:flex-start）。",
+    "导出前按流程阶段5清单检查：文字边界、对比度、数据口径、页序。"
+  ],
+  "minimumAppVersion": "0.21.2"
+}

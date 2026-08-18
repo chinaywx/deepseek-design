@@ -1,0 +1,7648 @@
+{
+ "meta": {
+  "slideW": 12192000,
+  "slideH": 6858000,
+  "count": 12
+ },
+ "slides": [
+  {
+   "n": 1,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide01-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide01-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide01-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "image",
+     "src": "assets/slide01-16.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3442,
+     "y": 0.0,
+     "w": 0.6558,
+     "h": 1.0
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 35.0,
+        "color": "0064B0",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "0052A1",
+        "alpha": null
+       },
+       {
+        "pos": 89.0,
+        "color": "156082",
+        "alpha": 0.0
+       }
+      ],
+      "angle": 0.0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.9352,
+     "h": 1.0
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 51.0,
+        "color": "0153A1",
+        "alpha": 0.76
+       },
+       {
+        "pos": 0.0,
+        "color": "00478E",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "0153A1",
+        "alpha": 0.0
+       }
+      ],
+      "angle": 0.0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0009,
+     "y": 0.0,
+     "w": 0.8224,
+     "h": 1.0
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "股票代码：",
+         "b": false,
+         "size": 15.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "300996",
+         "b": false,
+         "size": 15.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "股票代码：300996",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0803,
+     "y": 0.7673,
+     "w": 0.1955,
+     "h": 0.0471
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件",
+         "b": false,
+         "size": 18.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "股份有限公司",
+         "b": false,
+         "size": 18.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "普联软件股份有限公司",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0797,
+     "y": 0.7144,
+     "w": 0.3014,
+     "h": 0.0539
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "slide",
+     "x": 0.112,
+     "y": 0.6471,
+     "w": 0.004,
+     "h": 0.0944
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联大模型训练平台介绍",
+         "b": false,
+         "size": 48.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "普联大模型训练平台介绍",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "none",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.059,
+     "y": 0.347,
+     "w": 0.6017,
+     "h": 0.1212
+    },
+    {
+     "type": "image",
+     "src": "assets/slide01-22.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0874,
+     "y": 0.1591,
+     "w": 0.1476,
+     "h": 0.075
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout13.xml",
+   "items": [
+    {
+     "type": "image",
+     "src": "assets/slide02-14.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.418,
+     "h": 1.0
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "目录",
+         "b": true,
+         "size": 36.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "目录",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2754,
+     "y": 0.2194,
+     "w": 0.0968,
+     "h": 0.0942
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "CONTENTS",
+         "b": true,
+         "size": 28.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "CONTENTS",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.1832,
+     "y": 0.3203,
+     "w": 0.189,
+     "h": 0.0763
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "F2F2F2",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2934,
+     "y": 0.4174,
+     "w": 0.0657,
+     "h": 0.0067
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0064B0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4572,
+     "y": 0.2305,
+     "w": 0.4138,
+     "h": 0.0988
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.2463,
+     "w": 0.3337,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "一、普联模型训练平台简介",
+         "b": true,
+         "size": 24.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "一、普联模型训练平台简介",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.6262,
+     "w": 0.3549,
+     "h": 0.0671,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "三、模型训练场景",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "三、模型训练场景",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4839,
+     "y": 0.4362,
+     "w": 0.3289,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "二、模型训练能力",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "二、模型训练能力",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台简介",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "模型训练平台简介",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2765,
+     "y": 0.1422,
+     "w": 0.4446,
+     "h": 0.0552
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0038,
+     "y": 0.4229,
+     "w": 0.1255,
+     "h": 0.137,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "降低训练门槛",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "降低训练门槛",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-12.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0178,
+     "y": 0.3393,
+     "w": 0.1047,
+     "h": 0.1679
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0038,
+     "y": 0.6617,
+     "w": 0.1255,
+     "h": 0.137,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "算力资源高效调用",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "算力资源高效调用",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-17.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0178,
+     "y": 0.569,
+     "w": 0.1154,
+     "h": 0.1704
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1694,
+     "y": 0.2387,
+     "w": 0.6004,
+     "h": 0.6184
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "1C67F7",
+      "alpha": 0.4,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1749,
+     "y": 0.2516,
+     "w": 0.5871,
+     "h": 0.5882
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2007,
+     "y": 0.4907,
+     "w": 0.0722,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "数据准备",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "数据准备",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-24.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.197,
+     "y": 0.2841,
+     "w": 0.0785,
+     "h": 0.1476
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-28.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6211,
+     "y": 0.2662,
+     "w": 0.0879,
+     "h": 0.1472
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-32.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1892,
+     "y": 0.5992,
+     "w": 0.0848,
+     "h": 0.159
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-36.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6272,
+     "y": 0.602,
+     "w": 0.0916,
+     "h": 0.1439
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3177,
+     "y": 0.3862,
+     "w": 0.2736,
+     "h": 0.2686
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3493,
+     "y": 0.4907,
+     "w": 0.0841,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "数据集管理",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "数据集管理",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4763,
+     "y": 0.4907,
+     "w": 0.0722,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "数据上传",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "数据上传",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "snip2SameRect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4031,
+     "y": 0.2254,
+     "w": 0.1225,
+     "h": 0.059,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台",
+         "b": true,
+         "size": 14.0,
+         "color": "#104862",
+         "font": "等线"
+        }
+       ],
+       "text": "模型训练平台",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "93BAFB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3493,
+     "y": 0.4086,
+     "w": 0.0841,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型仓库",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模型仓库",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "93BAFB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3493,
+     "y": 0.5735,
+     "w": 0.0841,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "权限管理",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "权限管理",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "93BAFB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4763,
+     "y": 0.4086,
+     "w": 0.0722,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "训练调度",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "训练调度",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "93BAFB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4763,
+     "y": 0.5735,
+     "w": 0.0722,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "权责控制",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "权责控制",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartAlternateProcess",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.629,
+     "y": 0.4907,
+     "w": 0.0722,
+     "h": 0.057,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "部署应用",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "部署应用",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-55.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4169,
+     "y": 0.7266,
+     "w": 0.0593,
+     "h": 0.0815
+    },
+    {
+     "type": "shape",
+     "geom": "straightConnector1",
+     "fill": null,
+     "line": {
+      "color": "0660FE",
+      "alpha": null,
+      "w": 1.0
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1372,
+     "y": 0.5246,
+     "w": 0.0551,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "straightConnector1",
+     "fill": null,
+     "line": {
+      "color": "0660FE",
+      "alpha": null,
+      "w": 1.0
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1353,
+     "y": 0.7219,
+     "w": 0.0551,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": 0.4,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.781,
+     "y": 0.2841,
+     "w": 0.1766,
+     "h": 0.5557
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7899,
+     "y": 0.2685,
+     "w": 0.0813,
+     "h": 0.0469,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "场景应用",
+         "b": true,
+         "size": 12.0,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "场景应用",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7899,
+     "y": 0.3191,
+     "w": 0.1587,
+     "h": 0.1464,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "OCR",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "模型识别",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "OCR模型识别",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "基于多模态大模型识别，训练出准确识别的模型。",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "基于多模态大模型识别，训练出准确识别的模型。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7898,
+     "y": 0.6548,
+     "w": 0.1587,
+     "h": 0.1766,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "应收账款预测",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "应收账款预测",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "基于历史回款、销售计划与客户信用，预估未来应收余额、回款金额与时间，支撑现金流与资金规划。",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "基于历史回款、销售计划与客户信用，预估未来应收余额、回款金额与时间，支撑现金流与资金规划。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide03-110.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.8051,
+     "y": 0.471,
+     "w": 0.1255,
+     "h": 0.1766
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 100.0,
+        "color": "0070C0",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": null,
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "A2D8F0",
+        "alpha": null
+       }
+      ],
+      "angle": 0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0539,
+     "y": 0.8904,
+     "w": 0.8553,
+     "h": 0.059,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "全流程支撑：数据准备",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "-",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "模型训练",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "-",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "部署上线",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "全流程支撑：数据准备-模型训练-部署上线",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2374,
+     "y": 0.1046,
+     "w": 0.5252,
+     "h": 0.0716
+    },
+    {
+     "type": "shape",
+     "geom": "chevron",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2535,
+     "y": 0.1051,
+     "w": 0.0437,
+     "h": 0.0716
+    },
+    {
+     "type": "shape",
+     "geom": "chevron",
+     "fill": {
+      "kind": "solid",
+      "color": "0660FE",
+      "alpha": 0.49
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2434,
+     "y": 0.1199,
+     "w": 0.0257,
+     "h": 0.0421
+    },
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "156082",
+      "alpha": 0.42,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2885,
+     "y": 0.1768,
+     "w": 0.4741,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "chevron",
+     "fill": {
+      "kind": "solid",
+      "color": "156082",
+      "alpha": 0.24
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2374,
+     "y": 0.1323,
+     "w": 0.0134,
+     "h": 0.0219
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台：企业级",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "AI",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "模型训练一站式工具",
+         "b": true,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模型训练平台：企业级AI模型训练一站式工具",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2979,
+     "y": 0.1115,
+     "w": 0.4042,
+     "h": 0.0942
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide04-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide04-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide04-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台 ",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "· ",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "架构总览",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "模型训练平台 · 架构总览",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 100.0,
+        "color": "0070C0",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": null,
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "A2D8F0",
+        "alpha": null
+       }
+      ],
+      "angle": 0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.054,
+     "y": 0.9201,
+     "w": 0.892,
+     "h": 0.0481,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "平台执行基座 ",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "统一容器执行环境，屏蔽底层硬件差异，提供一致可靠的训练运行基座",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "平台执行基座 · 统一容器执行环境，屏蔽底层硬件差异，提供一致可靠的训练运行基座",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1085,
+     "y": 0.6631,
+     "w": 0.2129,
+     "h": 0.244
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualOperation",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1165,
+     "y": 0.6375,
+     "w": 0.1835,
+     "h": 0.0467,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "容器运行时层",
+         "b": true,
+         "size": 14.0,
+         "color": "#104862",
+         "font": "等线"
+        }
+       ],
+       "text": "容器运行时层",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1152,
+     "y": 0.7161,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "Docker Engine",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "Docker Engine",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1152,
+     "y": 0.7713,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "容器编排",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "容器编排",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1152,
+     "y": 0.8265,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "网络管理",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "网络管理",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2183,
+     "y": 0.7405,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "存储卷",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "存储卷",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2183,
+     "y": 0.8017,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "镜像管理",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "镜像管理",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4042,
+     "y": 0.6631,
+     "w": 0.2129,
+     "h": 0.244
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualOperation",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4123,
+     "y": 0.6375,
+     "w": 0.1835,
+     "h": 0.0467,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "多硬件后端适配层",
+         "b": true,
+         "size": 14.0,
+         "color": "#104862",
+         "font": "等线"
+        }
+       ],
+       "text": "多硬件后端适配层",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.413,
+     "y": 0.7051,
+     "w": 0.1957,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "NVIDIA",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "CUDA · GPU ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "驱动 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· NCCL",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "NVIDIACUDA · GPU 驱动 · NCCL",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4109,
+     "y": 0.773,
+     "w": 0.1978,
+     "h": 0.0613,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "Ascend",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "Ascend",
+       "algn": "ctr"
+      },
+      {
+       "runs": [
+        {
+         "t": "CANN · NPU ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "驱动 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· HCCL",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "CANN · NPU 驱动 · HCCL",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4109,
+     "y": 0.8396,
+     "w": 0.1978,
+     "h": 0.0614,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "可扩展",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "可扩展",
+       "algn": "ctr"
+      },
+      {
+       "runs": [
+        {
+         "t": "RuntimeAdapter",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": " ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": " · ",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "插件化",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "RuntimeAdapter  · 插件化",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6786,
+     "y": 0.6621,
+     "w": 0.2129,
+     "h": 0.244
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualOperation",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6866,
+     "y": 0.6365,
+     "w": 0.1835,
+     "h": 0.0467,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "资源池与持久化层",
+         "b": true,
+         "size": 14.0,
+         "color": "#104862",
+         "font": "等线"
+        }
+       ],
+       "text": "资源池与持久化层",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6853,
+     "y": 0.7151,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "GPU",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "资源池",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "GPU资源池",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6853,
+     "y": 0.7703,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "NPU",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "资源池",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "NPU资源池",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6853,
+     "y": 0.8255,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "PostgreSQL",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "PostgreSQL",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7884,
+     "y": 0.7394,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "节点设备池",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "节点设备池",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7884,
+     "y": 0.8007,
+     "w": 0.0931,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "高速存储",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "高速存储",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 100.0,
+        "color": "0070C0",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": null,
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "A2D8F0",
+        "alpha": null
+       }
+      ],
+      "angle": 0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1424,
+     "y": 0.5675,
+     "w": 0.7153,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "训练控制面 ",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "统一承载 ",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "API ",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "处理、后台调度、资源编排与可观测性",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "训练控制面 · 统一承载 API 处理、后台调度、资源编排与可观测性",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E8F1FB",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1814,
+     "y": 0.3596,
+     "w": 0.6371,
+     "h": 0.2068
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1923,
+     "y": 0.3868,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "任务调度引擎",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "Scheduler.",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "状态机",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "任务调度引擎Scheduler.状态机",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3512,
+     "y": 0.3868,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "资源编排",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "GPU / NPU ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "分配 ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "设备绑定",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "资源编排GPU / NPU 分配 · 设备绑定",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5074,
+     "y": 0.3868,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "节点管理",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "注册 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "心跳 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "健康检测",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "节点管理注册 · 心跳 · 健康检测",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6635,
+     "y": 0.3868,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "恢复服务",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "异常恢复 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "资源重建",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "恢复服务异常恢复 · 资源重建",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1923,
+     "y": 0.4723,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "上报处理",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "容器状态 ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "指标 ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "日志",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "上报处理容器状态 · 指标 · 日志",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3512,
+     "y": 0.4723,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模板中心",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "训练模板 ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "框架兼容",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模板中心训练模板 · 框架兼容",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5074,
+     "y": 0.4723,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "运行适配",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "NVIDIA · Ascend Adapter",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "运行适配NVIDIA · Ascend Adapter",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6635,
+     "y": 0.4723,
+     "w": 0.1479,
+     "h": 0.0627,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "可观测性",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "Metrics · ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "链路 ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "· ",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "结构化日志",
+         "b": false,
+         "size": 10.5,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "可观测性Metrics · 链路 · 结构化日志",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 100.0,
+        "color": "0070C0",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "74C4E9",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": null,
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "A2D8F0",
+        "alpha": null
+       }
+      ],
+      "angle": 0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.264,
+     "y": 0.3035,
+     "w": 0.4687,
+     "h": 0.0552,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "用户交互与业务应用",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "用户交互与业务应用",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3213,
+     "y": 0.0922,
+     "w": 0.3574,
+     "h": 0.2111
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3361,
+     "y": 0.2435,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "实验比对",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "实验比对",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4528,
+     "y": 0.2449,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "日志中心",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "日志中心",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5691,
+     "y": 0.2449,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "系统设置",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "系统设置",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3361,
+     "y": 0.1796,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型仓库",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模型仓库",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4528,
+     "y": 0.181,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "算力资源",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "算力资源",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5691,
+     "y": 0.181,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "监控告警",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "监控告警",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3361,
+     "y": 0.1209,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "工作台",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "工作台",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4528,
+     "y": 0.1222,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "训练任务",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "训练任务",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5691,
+     "y": 0.1222,
+     "w": 0.0971,
+     "h": 0.0501,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "数据集",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "数据集",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide04-83.png",
+     "rot": 12.133333333333333,
+     "origin": "slide",
+     "x": 0.058,
+     "y": 0.1291,
+     "w": 0.0599,
+     "h": 0.8569
+    },
+    {
+     "type": "image",
+     "src": "assets/slide04-86.png",
+     "rot": 350.7809833333333,
+     "origin": "slide",
+     "x": 0.8755,
+     "y": 0.1725,
+     "w": 0.0602,
+     "h": 0.7669
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout13.xml",
+   "items": [
+    {
+     "type": "image",
+     "src": "assets/slide05-14.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.418,
+     "h": 1.0
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "目录",
+         "b": true,
+         "size": 36.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "目录",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2754,
+     "y": 0.2194,
+     "w": 0.0968,
+     "h": 0.0942
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "CONTENTS",
+         "b": true,
+         "size": 28.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "CONTENTS",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.1832,
+     "y": 0.3203,
+     "w": 0.189,
+     "h": 0.0763
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "F2F2F2",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2934,
+     "y": 0.4174,
+     "w": 0.0657,
+     "h": 0.0067
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0064B0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4572,
+     "y": 0.4223,
+     "w": 0.4138,
+     "h": 0.0988
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.2463,
+     "w": 0.3337,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "一、普联模型训练平台简介",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "一、普联模型训练平台简介",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.6262,
+     "w": 0.3549,
+     "h": 0.0671,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "三、模型训练场景",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "三、模型训练场景",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4839,
+     "y": 0.4362,
+     "w": 0.3289,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "二、模型训练功能",
+         "b": true,
+         "size": 24.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "二、模型训练功能",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "—",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "调度配置",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "模型训练平台—调度配置",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-4.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3531,
+     "y": 0.1153,
+     "w": 0.6061,
+     "h": 0.2691
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-6.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0566,
+     "y": 0.1277,
+     "w": 0.252,
+     "h": 0.6185
+    },
+    {
+     "type": "image",
+     "src": "assets/slide06-8.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3531,
+     "y": 0.4127,
+     "w": 0.6061,
+     "h": 0.3335
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0698,
+     "y": 0.7678,
+     "w": 0.7526,
+     "h": 0.0489,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型仓库：",
+         "b": true,
+         "size": 14.0,
+         "color": "#0660FE",
+         "font": "等线"
+        },
+        {
+         "t": "专注于预训练模型、微调后模型资产的统一管理，实现模型规范化存储、版本迭代与权限管控。",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模型仓库：专注于预训练模型、微调后模型资产的统一管理，实现模型规范化存储、版本迭代与权限管控。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0698,
+     "y": 0.8383,
+     "w": 0.7526,
+     "h": 0.0489,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "数据集管理：",
+         "b": true,
+         "size": 14.0,
+         "color": "#0660FE",
+         "font": "等线"
+        },
+        {
+         "t": "数据集模块实现训练数据资产全生命周期管控，采用",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "快照驱动模型",
+         "b": true,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "，从根源保障训练实验可复现、可追溯、可校验。",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "数据集管理：数据集模块实现训练数据资产全生命周期管控，采用快照驱动模型，从根源保障训练实验可复现、可追溯、可校验。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "E5F1F9",
+      "alpha": null
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0698,
+     "y": 0.9011,
+     "w": 0.7526,
+     "h": 0.0489,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "算力资源：",
+         "b": true,
+         "size": 14.0,
+         "color": "#0660FE",
+         "font": "等线"
+        },
+        {
+         "t": "实现",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "GPU",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "计算节点资源的统一监控、统计与管理，助力用户实时掌握集群算力状态，合理调度资源。",
+         "b": false,
+         "size": 11.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "算力资源：实现GPU计算节点资源的统一监控、统计与管理，助力用户实时掌握集群算力状态，合理调度资源。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide07-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide07-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide07-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "核心功能",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "—",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "工作台",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "核心功能—工作台",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "image",
+     "src": "assets/slide07-4.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.1216,
+     "w": 0.7075,
+     "h": 0.6798
+    },
+    {
+     "type": "image",
+     "src": "assets/slide07-6.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0121,
+     "y": 0.56,
+     "w": 0.5265,
+     "h": 0.4034
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "工作台为平台首页，是用户感知平台整体运行状态、快速开展操作的核心入口，聚焦全局数据总览与高效快捷操作。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "工作台为平台首页，是用户感知平台整体运行状态、快速开展操作的核心入口，聚焦全局数据总览与高效快捷操作。",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "核心指标统计",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "可视化展示运行中任务数、已完成任务数、数据集总量、",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "GPU",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "利用率等核心业务与资源指标",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "核心指标统计：可视化展示运行中任务数、已完成任务数、数据集总量、GPU利用率等核心业务与资源指标",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "最近任务追踪",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "展示最新训练任务，快速查看任务运行状态、进度与基础信息",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "最近任务追踪：展示最新训练任务，快速查看任务运行状态、进度与基础信息",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "资源全景概览",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "统计展示集群节点总数、可用",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "GPU",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "数量、异常告警节点数量等资源状态",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "资源全景概览：统计展示集群节点总数、可用GPU数量、异常告警节点数量等资源状态",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "集中告警面板",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "统一汇总展示平台硬件、任务、系统异常告警信息，便于及时排查问题",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "集中告警面板：统一汇总展示平台硬件、任务、系统异常告警信息，便于及时排查问题",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "一站式快捷操作",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "支持一键创建训练任务、上传数据集、导入模型、查看实验对比报告等高频操作",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "一站式快捷操作：支持一键创建训练任务、上传数据集、导入模型、查看实验对比报告等高频操作",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7466,
+     "y": 0.0908,
+     "w": 0.2534,
+     "h": 0.8325
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "指标可视、任务追踪、资源管控、快捷操作",
+         "b": true,
+         "size": 18.0,
+         "color": "#1C67F7",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "指标可视、任务追踪、资源管控、快捷操作",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5578,
+     "y": 0.8784,
+     "w": 0.3777,
+     "h": 0.0539
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "核心功能",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "—",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "训练任务",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "核心功能—训练任务",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-6.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0128,
+     "y": 0.104,
+     "w": 0.2766,
+     "h": 0.2391
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-10.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3054,
+     "y": 0.104,
+     "w": 0.2014,
+     "h": 0.2391
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-16.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0128,
+     "y": 0.3814,
+     "w": 0.2061,
+     "h": 0.582
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-18.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2297,
+     "y": 0.3868,
+     "w": 0.3951,
+     "h": 0.5766
+    },
+    {
+     "type": "image",
+     "src": "assets/slide08-20.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.5259,
+     "y": 0.093,
+     "w": 0.445,
+     "h": 0.272
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": 0.85
+     },
+     "line": {
+      "color": "FFFFFF",
+      "alpha": null,
+      "w": 0.75
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6665,
+     "y": 0.3814,
+     "w": 0.3043,
+     "h": 0.582,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "训练任务是平台核心业务模块，覆盖",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "AI",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "训练任务从创建、调度、执行、监控到收尾的全生命周期管理，适配大模型微调与经典机器学习双场景。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "训练任务是平台核心业务模块，覆盖AI训练任务从创建、调度、执行、监控到收尾的全生命周期管理，适配大模型微调与经典机器学习双场景。",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "两种任务创建模式",
+         "b": true,
+         "size": 16.0,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "两种任务创建模式",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "模板驱动模式（推荐）",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "：基于预置算法模板自动填充镜像、启动命令、超参等配置，自动校验参数合法性，大幅降低用户使用门槛，规避配置错误",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模板驱动模式（推荐）：基于预置算法模板自动填充镜像、启动命令、超参等配置，自动校验参数合法性，大幅降低用户使用门槛，规避配置错误",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "传统自定义模式",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "：兼容老旧使用习惯，支持用户手动填写全部配置参数，灵活性更高",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "传统自定义模式：兼容老旧使用习惯，支持用户手动填写全部配置参数，灵活性更高",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "标准任务生命周期",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "标准任务生命周期",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "创建 → 待调度 → 已调度 → 启动中 → 运行中 → 成功",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "/",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "失败",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "/",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "停止",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "/",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "失联（全状态可控可追溯）",
+         "b": false,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "创建 → 待调度 → 已调度 → 启动中 → 运行中 → 成功/失败/停止/失联（全状态可控可追溯）",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "监控与分析",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "+",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "权责配置",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "监控与分析+权责配置",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-4.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0342,
+     "y": 0.0999,
+     "w": 0.5257,
+     "h": 0.2629
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-12.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0494,
+     "y": 0.2175,
+     "w": 0.5257,
+     "h": 0.5007
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "日志中心（",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        },
+        {
+         "t": "Log Center",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        },
+        {
+         "t": "）",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        }
+       ],
+       "text": "日志中心（Log Center）",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "统一汇聚平台系统日志、组件运行日志、训练任务日志，支持日志检索、筛选、查询、导出，实现全场景问题溯源、故障排查、运行审计。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "统一汇聚平台系统日志、组件运行日志、训练任务日志，支持日志检索、筛选、查询、导出，实现全场景问题溯源、故障排查、运行审计。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.627,
+     "y": 0.1128,
+     "w": 0.3561,
+     "h": 0.1481
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "实验对比（",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        },
+        {
+         "t": "Experiment Comparison",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        },
+        {
+         "t": "）",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        }
+       ],
+       "text": "实验对比（Experiment Comparison）",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "支持用户选取多个不同参数、不同配置的训练任务，进行指标、效果、耗时、资源消耗的全方位对比分析，辅助用户快速完成超参数调优、最优模型选型、训练方案迭代优化。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "支持用户选取多个不同参数、不同配置的训练任务，进行指标、效果、耗时、资源消耗的全方位对比分析，辅助用户快速完成超参数调优、最优模型选型、训练方案迭代优化。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.627,
+     "y": 0.3712,
+     "w": 0.3561,
+     "h": 0.175
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-8.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0647,
+     "y": 0.6086,
+     "w": 0.5257,
+     "h": 0.2193
+    },
+    {
+     "type": "image",
+     "src": "assets/slide09-6.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.08,
+     "y": 0.7647,
+     "w": 0.5257,
+     "h": 0.1993
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "系统设置与权限管理",
+         "b": true,
+         "size": 16.0,
+         "color": "#0070C0",
+         "font": "等线"
+        }
+       ],
+       "text": "系统设置与权限管理",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "系统设置",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "仅管理员",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "/",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "运维权限可操作，支持平台级全局参数配置、功能开关、资源配额设置。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "系统设置：仅管理员/运维权限可操作，支持平台级全局参数配置、功能开关、资源配额设置。",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "权限管理",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "基于",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "RBAC",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "角色权限模型，精细化管控用户操作权限、资源访问权限。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "权限管理：基于RBAC角色权限模型，精细化管控用户操作权限、资源访问权限。",
+       "algn": "l"
+      },
+      {
+       "runs": [
+        {
+         "t": "统一鉴权拦截",
+         "b": true,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "：",
+         "b": false,
+         "size": 16.0,
+         "color": "#000000",
+         "font": "等线"
+        },
+        {
+         "t": "内置统一权限跳转页面，规范权限校验流程。",
+         "b": false,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "统一鉴权拦截：内置统一权限跳转页面，规范权限校验流程。",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.627,
+     "y": 0.6566,
+     "w": 0.3561,
+     "h": 0.2513
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout13.xml",
+   "items": [
+    {
+     "type": "image",
+     "src": "assets/slide10-14.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.418,
+     "h": 1.0
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "目录",
+         "b": true,
+         "size": 36.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "目录",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2754,
+     "y": 0.2194,
+     "w": 0.0968,
+     "h": 0.0942
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "CONTENTS",
+         "b": true,
+         "size": 28.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "CONTENTS",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.1832,
+     "y": 0.3203,
+     "w": 0.189,
+     "h": 0.0763
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "F2F2F2",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2934,
+     "y": 0.4174,
+     "w": 0.0657,
+     "h": 0.0067
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "solid",
+      "color": "0064B0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4496,
+     "y": 0.6104,
+     "w": 0.4138,
+     "h": 0.0988
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.2463,
+     "w": 0.3337,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "一、普联模型训练平台简介",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "一、普联模型训练平台简介",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4791,
+     "y": 0.6262,
+     "w": 0.3549,
+     "h": 0.0671,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "三、模型训练场景",
+         "b": true,
+         "size": 24.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "三、模型训练场景",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4839,
+     "y": 0.4362,
+     "w": 0.3289,
+     "h": 0.0673,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "二、模型训练功能",
+         "b": true,
+         "size": 24.0,
+         "color": "#0052A1",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "二、模型训练功能",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "OCR",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        },
+        {
+         "t": "识别模型训练场景",
+         "b": true,
+         "size": 22.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "OCR识别模型训练场景",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": null,
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0289,
+     "y": 0.0142,
+     "w": 0.8625,
+     "h": 0.0552
+    },
+    {
+     "type": "shape",
+     "geom": "homePlate",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0233,
+     "y": 0.1139,
+     "w": 0.2956,
+     "h": 0.0613,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "       单据及附件信息",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "单据及附件信息",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": "square",
+      "insets": {
+       "l": 54000,
+       "t": 54000,
+       "r": 54000,
+       "b": 54000
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "freeform",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0413,
+     "y": 0.1299,
+     "w": 0.0312,
+     "h": 0.0361
+    },
+    {
+     "type": "shape",
+     "geom": "homePlate",
+     "fill": {
+      "kind": "solid",
+      "color": "0070C0",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7236,
+     "y": 0.1165,
+     "w": 0.2436,
+     "h": 0.058,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "        智能体编排",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "智能体编排",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": "square",
+      "insets": {
+       "l": 54000,
+       "t": 54000,
+       "r": 54000,
+       "b": 54000
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "freeform",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7424,
+     "y": 0.1285,
+     "w": 0.04,
+     "h": 0.0353
+    },
+    {
+     "type": "shape",
+     "geom": "homePlate",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3341,
+     "y": 0.1161,
+     "w": 0.3744,
+     "h": 0.0598,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台",
+         "b": true,
+         "size": 14.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "模型训练平台",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": "ctr",
+      "wrap": "square",
+      "insets": {
+       "l": 54000,
+       "t": 54000,
+       "r": 54000,
+       "b": 54000
+      }
+     }
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-40.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0936,
+     "y": 0.2197,
+     "w": 0.1561,
+     "h": 0.216
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-56.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0739,
+     "y": 0.6293,
+     "w": 0.0778,
+     "h": 0.1636
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-57.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1602,
+     "y": 0.6329,
+     "w": 0.073,
+     "h": 0.162
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "单据信息",
+         "b": false,
+         "size": 12.0,
+         "color": "#0974D4",
+         "font": "方正宝黑体 简 Medium"
+        }
+       ],
+       "text": "单据信息",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.067,
+     "y": 0.2929,
+     "w": 0.0291,
+     "h": 0.121
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "附件信息",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "附件信息",
+       "algn": "ctr"
+      },
+      {
+       "runs": [
+        {
+         "t": "（如：菜单明细、住宿明细）",
+         "b": true,
+         "size": 12.0,
+         "color": "#000000",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "（如：菜单明细、住宿明细）",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1061,
+     "y": 0.8123,
+     "w": 0.1032,
+     "h": 0.1221
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "模型训练平台",
+         "b": false,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "模型训练平台",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "t",
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.4601,
+     "y": 0.86,
+     "w": 0.1282,
+     "h": 0.049
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-189.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.1003,
+     "y": 0.4572,
+     "w": 0.1518,
+     "h": 0.1332
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "票据信息",
+         "b": false,
+         "size": 12.0,
+         "color": "#0974D4",
+         "font": "方正宝黑体 简 Medium"
+        }
+       ],
+       "text": "票据信息",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.064,
+     "y": 0.4562,
+     "w": 0.0355,
+     "h": 0.121
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-8.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3499,
+     "y": 0.5598,
+     "w": 0.1539,
+     "h": 0.2638
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-9.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.524,
+     "y": 0.5598,
+     "w": 0.16,
+     "h": 0.2638
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-11.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3476,
+     "y": 0.2124,
+     "w": 0.3363,
+     "h": 0.33
+    },
+    {
+     "type": "shape",
+     "geom": "freeform",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 44.0,
+        "color": "4393F7",
+        "alpha": 0.0
+       },
+       {
+        "pos": 90.0,
+        "color": "D1D1D1",
+        "alpha": null
+       }
+      ],
+      "angle": 180.0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.2242,
+     "y": 0.3204,
+     "w": 0.1047,
+     "h": 0.4491
+    },
+    {
+     "type": "shape",
+     "geom": "freeform",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 44.0,
+        "color": "4393F7",
+        "alpha": 0.0
+       },
+       {
+        "pos": 90.0,
+        "color": "D1D1D1",
+        "alpha": null
+       }
+      ],
+      "angle": 180.0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.6618,
+     "y": 0.314,
+     "w": 0.1047,
+     "h": 0.4491
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-15.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7714,
+     "y": 0.2215,
+     "w": 0.1047,
+     "h": 0.2779
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-16.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7742,
+     "y": 0.525,
+     "w": 0.1047,
+     "h": 0.2985
+    },
+    {
+     "type": "image",
+     "src": "assets/slide11-18.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.8836,
+     "y": 0.3312,
+     "w": 0.1047,
+     "h": 0.3515
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "多模态附件识别智能体",
+         "b": false,
+         "size": 18.0,
+         "color": "#000000",
+         "font": "等线"
+        }
+       ],
+       "text": "多模态附件识别智能体",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": "t",
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7941,
+     "y": 0.8574,
+     "w": 0.1909,
+     "h": 0.049
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "bg": {
+    "image": "assets/bg-slideMaster1.png"
+   },
+   "master": "/ppt/slideMasters/slideMaster1.xml",
+   "layout": "/ppt/slideLayouts/slideLayout12.xml",
+   "items": [
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E8E8E8",
+      "alpha": null,
+      "w": 0.5
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0844,
+     "w": 1.0,
+     "h": 0.0
+    },
+    {
+     "type": "shape",
+     "geom": "flowChartManualInput",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "layout",
+     "x": 0.0029,
+     "y": 0.0151,
+     "w": 0.0222,
+     "h": 0.0503
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "0052A1",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.9703,
+     "w": 1.0,
+     "h": 0.0297
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": ",",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        },
+        {
+         "t": "版权所有",
+         "b": true,
+         "size": 8.8,
+         "color": "#FFFFFF",
+         "font": "等线"
+        }
+       ],
+       "text": "普联软件股份有限公司,版权所有",
+       "algn": "l"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0436,
+     "y": 0.9678,
+     "w": 0.1579,
+     "h": 0.0344
+    },
+    {
+     "type": "shape",
+     "geom": "rtTriangle",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 90.0,
+     "origin": "layout",
+     "x": 0.1895,
+     "y": 0.9628,
+     "w": 0.0161,
+     "h": 0.0374
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "solid",
+      "color": "FFFFFF",
+      "alpha": null
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.2086,
+     "y": 0.9549,
+     "w": 0.7914,
+     "h": 0.04
+    },
+    {
+     "type": "image",
+     "src": "assets/slide12-9.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0041,
+     "y": 0.976,
+     "w": 0.0433,
+     "h": 0.022
+    },
+    {
+     "type": "image",
+     "src": "assets/slide12-13.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.9205,
+     "y": 0.0296,
+     "w": 0.065,
+     "h": 0.033
+    },
+    {
+     "type": "image",
+     "src": "assets/slide12-10.png",
+     "rot": 0,
+     "origin": "layout",
+     "x": 0.0,
+     "y": 0.0004,
+     "w": 0.9996,
+     "h": 0.9996
+    },
+    {
+     "type": "image",
+     "src": "assets/slide12-52.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.3442,
+     "y": 0.0,
+     "w": 0.6558,
+     "h": 1.0
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 41.0,
+        "color": "0064B0",
+        "alpha": null
+       },
+       {
+        "pos": 0.0,
+        "color": "00478E",
+        "alpha": null
+       },
+       {
+        "pos": 89.0,
+        "color": "156082",
+        "alpha": 0.0
+       }
+      ],
+      "angle": 0.0
+     },
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": -0.0,
+     "y": 0.0,
+     "w": 0.922,
+     "h": 1.0
+    },
+    {
+     "type": "shape",
+     "geom": "roundRect",
+     "fill": {
+      "kind": "gradient",
+      "stops": [
+       {
+        "pos": 51.0,
+        "color": "0153A1",
+        "alpha": 0.63
+       },
+       {
+        "pos": 0.0,
+        "color": "00478E",
+        "alpha": null
+       },
+       {
+        "pos": 100.0,
+        "color": "0153A1",
+        "alpha": 0.0
+       }
+      ],
+      "angle": 0.0
+     },
+     "line": null,
+     "rot": 270.0,
+     "origin": "slide",
+     "x": 0.3795,
+     "y": -0.1025,
+     "w": 0.2409,
+     "h": 1.7778
+    },
+    {
+     "type": "text",
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "汇报结束，敬请各位领导指导",
+         "b": true,
+         "size": 38.0,
+         "color": "#000000",
+         "font": "清雅黑体"
+        }
+       ],
+       "text": "汇报结束，敬请各位领导指导",
+       "algn": "ctr"
+      },
+      {
+       "runs": [
+        {
+         "t": "谢谢观看！",
+         "b": true,
+         "size": 38.0,
+         "color": "#000000",
+         "font": "清雅黑体"
+        }
+       ],
+       "text": "谢谢观看！",
+       "algn": "ctr"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.22,
+     "y": 0.3263,
+     "w": 0.5753,
+     "h": 0.2557
+    },
+    {
+     "type": "shape",
+     "geom": "rect",
+     "fill": null,
+     "line": null,
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.7587,
+     "y": 0.7849,
+     "w": 0.2125,
+     "h": 0.0926,
+     "paras": [
+      {
+       "runs": [
+        {
+         "t": "Pansoft",
+         "b": false,
+         "size": 16.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        },
+        {
+         "t": " Co., Ltd.",
+         "b": false,
+         "size": 16.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "Pansoft Co., Ltd.",
+       "algn": "r"
+      },
+      {
+       "runs": [
+        {
+         "t": "普联软件股份有限公司   ",
+         "b": false,
+         "size": 16.0,
+         "color": "#FFFFFF",
+         "font": "微软雅黑"
+        }
+       ],
+       "text": "普联软件股份有限公司",
+       "algn": "r"
+      }
+     ],
+     "tmeta": {
+      "anchor": null,
+      "wrap": "square",
+      "insets": {
+       "l": 91440,
+       "t": 45720,
+       "r": 91440,
+       "b": 45720
+      }
+     }
+    },
+    {
+     "type": "shape",
+     "geom": "line",
+     "fill": null,
+     "line": {
+      "color": "E3E8F1",
+      "alpha": 0.35,
+      "w": 1.5
+     },
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0463,
+     "y": 0.9083,
+     "w": 0.925,
+     "h": 0.0
+    },
+    {
+     "type": "image",
+     "src": "assets/slide12-47.png",
+     "rot": 0,
+     "origin": "slide",
+     "x": 0.0874,
+     "y": 0.1591,
+     "w": 0.1476,
+     "h": 0.075
+    }
+   ]
+  }
+ ]
+}
