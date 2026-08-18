@@ -1,6 +1,6 @@
 import * as React from "react";
 import type { Context } from "@deepseek-ai/cordis";
-import type { ConvViewProps } from "@deepseek-ai/dsh-client-ui-conversation/client";
+import type { ConvViewProps, DetailsStudioViewProps } from "@deepseek-ai/dsh-client-ui-conversation/client";
 import type {} from "@deepseek-ai/dsh-client-runtime/client";
 
 import {
@@ -20,7 +20,7 @@ export type DeepSeekDesignStudioClientOptions = {
 export const inject = ["slots"];
 
 export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioClientOptions) {
-  function StudioView({ sessionId, useWorkspaces, inputActions }: ConvViewProps) {
+  function StudioView({ sessionId, useWorkspaces, inputActions }: ConvViewProps | DetailsStudioViewProps) {
     const iframeRef = React.useRef<HTMLIFrameElement>(null);
     const workspace = useWorkspaces((state) => state.items.find((item) => item.sessionIds.includes(sessionId)));
     const projectId = `${String(sessionId)}${options.projectSuffix ?? ""}`;
@@ -71,6 +71,12 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
   return function apply(ctx: Context): void {
     ctx.slots.inject("conversation.view", () => ctx.slots.register({
       name: "conversation.view",
+      id: options.viewId,
+      order: 20,
+      label: options.label,
+    }, StudioView));
+    ctx.slots.inject("details.studio", () => ctx.slots.register({
+      name: "details.studio",
       id: options.viewId,
       order: 20,
       label: options.label,
