@@ -186,11 +186,19 @@ function dockTabStyle(active: boolean): React.CSSProperties {
   };
 }
 
-/** 「⟳ 刷新画布」：重载当前面板 iframe，拉取磁盘上的最新文件（服务端实时读盘）。 */
+/** 「⟳ 刷新画布」：重载当前面板 iframe，拉取磁盘上的最新文件（服务端实时读盘）。
+ *  先尝试给 iframe URL 追加/替换 __refresh 时间戳参数：URL 变化必然触发完整导航，
+ *  可绕过 index.html 自身的 immutable 缓存；失败再退化为 location.reload()。 */
 function reloadStudioFrame() {
   const dock = document.querySelector('[aria-label="Studio dock"]');
   const frame = dock?.querySelector("iframe") as HTMLIFrameElement | null;
   if (!frame) return;
+  try {
+    const url = new URL(frame.src);
+    url.searchParams.set("__refresh", String(Date.now()));
+    frame.src = url.toString();
+    return;
+  } catch {}
   try {
     frame.contentWindow?.location.reload();
   } catch {
