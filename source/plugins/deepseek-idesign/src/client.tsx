@@ -20,7 +20,7 @@ export type DeepSeekDesignStudioClientOptions = {
 export const inject = ["slots"];
 
 export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioClientOptions) {
-  function StudioView({ sessionId, useWorkspaces, inputActions }: ConvViewProps | DetailsStudioViewProps) {
+  function StudioView({ sessionId, useWorkspaces, inputActions, refreshKey }: ConvViewProps | DetailsStudioViewProps) {
     const iframeRef = React.useRef<HTMLIFrameElement>(null);
     const workspace = useWorkspaces((state) => state.items.find((item) => item.sessionIds.includes(sessionId)));
     const projectId = `${String(sessionId)}${options.projectSuffix ?? ""}`;
@@ -55,6 +55,7 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
     }
 
     const query = new URLSearchParams({ workspaceId: String(workspace.workspaceId), sessionId: String(sessionId) });
+    if (refreshKey !== undefined) query.set("refresh", String(refreshKey));
     return (
       <section style={shellStyle} aria-label={`iPolloWork ${options.studioTitle}`}>
         <iframe
