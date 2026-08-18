@@ -61,7 +61,7 @@ window.__ModuleLoader__.load({
 		//#region src/client.tsx
 		const inject = ["slots"];
 		function createDeepSeekDesignStudioClient(options) {
-			function StudioView({ sessionId, useWorkspaces, inputActions }) {
+			function StudioView({ sessionId, useWorkspaces, inputActions, refreshKey }) {
 				const iframeRef = react.useRef(null);
 				const workspace = useWorkspaces((state) => state.items.find((item) => item.sessionIds.includes(sessionId)));
 				const projectId = `${String(sessionId)}${options.projectSuffix ?? ""}`;
@@ -92,6 +92,7 @@ window.__ModuleLoader__.load({
 					workspaceId: String(workspace.workspaceId),
 					sessionId: String(sessionId)
 				});
+				if (refreshKey !== void 0) query.set("refresh", String(refreshKey));
 				return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("section", {
 					style: shellStyle,
 					"aria-label": `iPolloWork ${options.studioTitle}`,
@@ -106,8 +107,8 @@ window.__ModuleLoader__.load({
 			}
 			return function apply(ctx) {
 				const slots = ctx.slots;
-				slots.inject("studio.panels", () => slots.register({
-					name: "studio.panels",
+				slots.inject("details.studio", () => slots.register({
+					name: "details.studio",
 					id: "design",
 					order: 20,
 					label: options.label

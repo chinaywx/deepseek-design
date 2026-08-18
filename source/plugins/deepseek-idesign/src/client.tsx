@@ -20,7 +20,7 @@ export type DeepSeekDesignStudioClientOptions = {
 export const inject = ["slots"];
 
 export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioClientOptions) {
-  function StudioView({ sessionId, useWorkspaces, inputActions }: ConvViewProps) {
+  function StudioView({ sessionId, useWorkspaces, inputActions, refreshKey }: ConvViewProps & { refreshKey?: number }) {
     const iframeRef = React.useRef<HTMLIFrameElement>(null);
     const workspace = useWorkspaces((state) => state.items.find((item) => item.sessionIds.includes(sessionId)));
     const projectId = `${String(sessionId)}${options.projectSuffix ?? ""}`;
@@ -55,6 +55,8 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
     }
 
     const query = new URLSearchParams({ workspaceId: String(workspace.workspaceId), sessionId: String(sessionId) });
+    // DSH dock 的 ⟳ 刷新按钮通过 owner 传入递增 refreshKey，拼进 URL 强制重载。
+    if (refreshKey !== undefined) query.set("refresh", String(refreshKey));
     return (
       <section style={shellStyle} aria-label={`iPolloWork ${options.studioTitle}`}>
         <iframe
@@ -69,13 +71,13 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
   }
 
   return function apply(ctx: Context): void {
-    // 与 deepseek-ippt 的 StudioDock 共用右侧面板：只向 studio.panels 贡献一个
-    // 面板条目（dock、头部开关由 ippt 侧注册，避免同优先级/同 id 冲突），
-    // 不再注册 conversation.view 主标签。
-    // studio.panels 由插件侧声明，不在 dsh-client-ui-slots 的 SlotMap 类型里，故走 any。
+    // 面板视图注册进 DSH 内置 details.studio 槽位：dock 骨架（标签栏/刷新/开关）
+    // 归 DSH，插件只做内容提供者；不注册 conversation.view 主标签。
+    // details.studio 由 DSH ui-conversation 声明，本包开发依赖的 rc.6 类型里
+    // 还没有它（tsdown 构建不做类型检查），故走 any。
     const slots = ctx.slots as any;
-    slots.inject("studio.panels", () => slots.register({
-      name: "studio.panels",
+    slots.inject("details.studio", () => slots.register({
+      name: "details.studio",
       id: "design",
       order: 20,
       label: options.label,
