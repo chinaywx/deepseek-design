@@ -95,6 +95,7 @@
   "scripts": {
     "build": "pnpm run build:plugin && pnpm run build:studio",
     "build:plugin": "tsdown",
+    "build:client": "tsdown",
     "build:studio": "vite build --config studio/vite.config.ts",
     "check": "tsc -p tsconfig.json --noEmit && tsc -p ../design-studio/studio/tsconfig.json --noEmit"
   }
