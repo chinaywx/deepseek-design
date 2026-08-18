@@ -1,13 +1,13 @@
 import * as React from "react";
 import type { Context } from "@deepseek-ai/cordis";
-import type { ConvViewProps, DetailsStudioViewProps } from "@deepseek-ai/dsh-client-ui-conversation/client";
+import type { ConvViewProps } from "@deepseek-ai/dsh-client-ui-conversation/client";
 import type {} from "@deepseek-ai/dsh-client-runtime/client";
 
 import {
   DESIGN_STUDIO_HOST_CHANNEL,
   designStudioAskAiPrompt,
   isDesignStudioHostMessage,
-} from "../../../../packages/design-studio/src/bridge";
+} from "../../../shared/design-studio/src/bridge";
 
 export type DeepSeekDesignStudioClientOptions = {
   routeRoot: `/${string}`;
@@ -20,7 +20,7 @@ export type DeepSeekDesignStudioClientOptions = {
 export const inject = ["slots"];
 
 export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioClientOptions) {
-  function StudioView({ sessionId, useWorkspaces, inputActions, refreshKey }: ConvViewProps | DetailsStudioViewProps) {
+  function StudioView({ sessionId, useWorkspaces, inputActions }: ConvViewProps) {
     const iframeRef = React.useRef<HTMLIFrameElement>(null);
     const workspace = useWorkspaces((state) => state.items.find((item) => item.sessionIds.includes(sessionId)));
     const projectId = `${String(sessionId)}${options.projectSuffix ?? ""}`;
@@ -55,7 +55,6 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
     }
 
     const query = new URLSearchParams({ workspaceId: String(workspace.workspaceId), sessionId: String(sessionId) });
-    if (refreshKey !== undefined) query.set("refresh", String(refreshKey));
     return (
       <section style={shellStyle} aria-label={`iPolloWork ${options.studioTitle}`}>
         <iframe
@@ -70,15 +69,14 @@ export function createDeepSeekDesignStudioClient(options: DeepSeekDesignStudioCl
   }
 
   return function apply(ctx: Context): void {
-    ctx.slots.inject("conversation.view", () => ctx.slots.register({
-      name: "conversation.view",
-      id: options.viewId,
-      order: 20,
-      label: options.label,
-    }, StudioView));
-    ctx.slots.inject("details.studio", () => ctx.slots.register({
-      name: "details.studio",
-      id: options.viewId,
+    // 与 deepseek-ippt 的 StudioDock 共用右侧面板：只向 studio.panels 贡献一个
+    // 面板条目（dock、头部开关由 ippt 侧注册，避免同优先级/同 id 冲突），
+    // 不再注册 conversation.view 主标签。
+    // studio.panels 由插件侧声明，不在 dsh-client-ui-slots 的 SlotMap 类型里，故走 any。
+    const slots = ctx.slots as any;
+    slots.inject("studio.panels", () => slots.register({
+      name: "studio.panels",
+      id: "design",
       order: 20,
       label: options.label,
     }, StudioView));

@@ -105,9 +105,10 @@ window.__ModuleLoader__.load({
 				});
 			}
 			return function apply(ctx) {
-				ctx.slots.inject("conversation.view", () => ctx.slots.register({
-					name: "conversation.view",
-					id: options.viewId,
+				const slots = ctx.slots;
+				slots.inject("studio.panels", () => slots.register({
+					name: "studio.panels",
+					id: "design",
 					order: 20,
 					label: options.label
 				}, StudioView));
