@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ipollowork.pptx-iplink-skeleton",
+  "version": "1.0.0",
+  "kind": "design",
+  "category": "slides",
+  "subcategory": "product-intro",
+  "style": "technical",
+  "tags": [
+    "pptx-compatible",
+    "iplink",
+    "corporate",
+    "skeleton"
+  ],
+  "pptxCompatibility": "native-editable",
+  "surface": "design",
+  "title": "普联企业推介·骨架版",
+  "description": "普联版式骨架模板：12 页结构（封面/目录章节隔页×3/内容页/结尾）全部替换为占位文本，保留几何、配色与图片位，填内容即用。",
+  "cover": "cover.png",
+  "entry": "entry.html",
+  "source": {
+    "name": "iPLink 普联软件",
+    "license": "Proprietary"
+  },
+  "designSystem": {
+    "tokenVersion": 1,
+    "editableGroups": [
+      "theme",
+      "background",
+      "typography",
+      "components"
+    ],
+    "tokens": "design-tokens.css",
+    "variables": [
+      {
+        "id": "--ipw-color-primary",
+        "label": "品牌主色",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-accent",
+        "label": "品牌深蓝",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-secondary",
+        "label": "浅蓝底",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-on-primary",
+        "label": "主色上文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-bg",
+        "label": "页面背景",
+        "type": "color",
+        "group": "background"
+      },
+      {
+        "id": "--ipw-color-text",
+        "label": "正文文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-color-muted",
+        "label": "次要文字",
+        "type": "color",
+        "group": "theme"
+      },
+      {
+        "id": "--ipw-font-display",
+        "label": "标题字体",
+        "type": "font",
+        "group": "typography"
+      },
+      {
+        "id": "--ipw-font-body",
+        "label": "正文字体",
+        "type": "font",
+        "group": "typography"
+      },
+      {
+        "id": "--ipw-card-radius",
+        "label": "圆角",
+        "type": "number",
+        "group": "components"
+      }
+    ]
+  },
+  "applyChecklist": [
+    "逐页把占位文本替换为真实内容：标题写观点句，正文写要点，注释标明数据来源。",
+    "保持版式骨架：封面 → 目录（蓝色高亮框标记当前章节）→ 图文内容页 → 结尾页；章节数变化时增删目录隔页。",
+    "示例图片仅作占位，替换为真实产品图/截图，保持原图位与尺寸。",
+    "目录条目文字保持左对齐（align-items:flex-start），高亮框随当前章节移动。",
+    "导出前按 PPT制作流程.md 阶段5清单检查：文字边界、对比度、数据口径、页序。"
+  ],
+  "minimumAppVersion": "0.21.2"
+}
