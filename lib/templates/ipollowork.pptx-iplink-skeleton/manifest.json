@@ -15,7 +15,7 @@
   "pptxCompatibility": "native-editable",
   "surface": "design",
   "title": "普联企业推介·骨架版",
-  "description": "普联版式骨架模板：12 页结构（封面/目录章节隔页×3/内容页/结尾）全部替换为占位文本，保留几何、配色与图片位，填内容即用。",
+  "description": "普联版式骨架模板：4 页精简结构（封面/目录/图文内容页/结尾）全部为占位文本，保留几何、配色与图片位，填内容即用，可按需复制页面扩充。",
   "cover": "cover.png",
   "entry": "entry.html",
   "source": {
